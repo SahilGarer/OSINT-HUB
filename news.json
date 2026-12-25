@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:26:14.251278+00:00",
+ "updated": "2026-12-25T22:39:41.262059+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,38 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "p": "2026-12-25T18:28:52+00:00",
+   "d": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "p": "2026-12-25T17:19:21+00:00",
+   "d": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the ",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "p": "2026-12-25T15:53:47+00:00",
+   "d": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management ",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "p": "2026-12-25T15:21:32+00:00",
+   "d": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [",
+   "src": "BleepingComputer"
+  },
   {
    "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -161,14 +193,6 @@
    "src": "BleepingComputer"
   },
   {
-   "id": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "p": "2026-12-23T19:36:16+00:00",
-   "d": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun",
-   "src": "The Hacker News"
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
    "title": "W3C resets all account passwords after hackers breach its systems",
    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -183,22 +207,6 @@
    "p": "2026-12-23T17:40:49+00:00",
    "d": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
    "src": "BleepingComputer"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "p": "2026-12-23T16:50:51+00:00",
-   "d": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a si",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "p": "2026-12-23T16:09:00+00:00",
-   "d": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. Mo",
-   "src": "The Hacker News"
   },
   {
    "id": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
@@ -246,14 +254,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
    "p": "2026-12-23T08:30:49+00:00",
    "d": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized fina",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "p": "2026-12-22T22:32:06+00:00",
-   "d": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
    "src": "BleepingComputer"
   },
   {
