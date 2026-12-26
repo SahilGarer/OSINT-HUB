@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:24:13.735545+00:00",
+ "updated": "2026-12-26T12:44:20.471586+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,22 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "p": "2026-12-26T08:47:44+00:00",
+   "d": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "p": "2026-12-26T06:46:11+00:00",
+   "d": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -158,22 +174,6 @@
    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "p": "2026-12-24T09:24:19+00:00",
    "d": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. ",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "p": "2026-12-24T09:24:16+00:00",
-   "d": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are liste",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "p": "2026-12-24T06:32:03+00:00",
-   "d": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who",
    "src": "The Hacker News"
   },
   {
