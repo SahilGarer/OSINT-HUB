@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:39:41.262059+00:00",
+ "updated": "2026-12-26T05:24:13.735545+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,14 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "p": "2026-12-25T22:10:54+00:00",
+   "d": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. T",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -166,14 +174,6 @@
    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
    "p": "2026-12-24T06:32:03+00:00",
    "d": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "p": "2026-12-24T05:48:28+00:00",
-   "d": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie",
    "src": "The Hacker News"
   },
   {
