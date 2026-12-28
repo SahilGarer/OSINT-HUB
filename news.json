@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:42:33.873221+00:00",
+ "updated": "2026-12-28T16:00:37.200121+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,54 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "p": "2026-12-28T15:45:22+00:00",
+   "d": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "p": "2026-12-28T15:23:54+00:00",
+   "d": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "p": "2026-12-28T14:39:18+00:00",
+   "d": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "p": "2026-12-28T13:28:56+00:00",
+   "d": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "p": "2026-12-28T12:23:41+00:00",
+   "d": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "p": "2026-12-28T05:46:55+00:00",
+   "d": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PH",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -169,14 +217,6 @@
    "src": "The Hacker News"
   },
   {
-   "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "p": "2026-12-25T05:46:28+00:00",
-   "d": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which origi",
-   "src": "The Hacker News"
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -206,46 +246,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "p": "2026-12-24T10:50:25+00:00",
    "d": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "p": "2026-12-24T09:49:51+00:00",
-   "d": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "p": "2026-12-23T20:56:29+00:00",
-   "d": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "p": "2026-12-23T20:19:22+00:00",
-   "d": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "p": "2026-12-23T18:33:14+00:00",
-   "d": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "p": "2026-12-23T17:40:49+00:00",
-   "d": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
    "src": "BleepingComputer"
   },
   {
