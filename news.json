@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:00:37.200121+00:00",
+ "updated": "2026-12-29T01:39:53.746325+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,70 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "p": "2026-12-28T22:51:08+00:00",
+   "d": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "p": "2026-12-28T21:37:41+00:00",
+   "d": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "p": "2026-12-28T19:59:35+00:00",
+   "d": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "src": "BleepingComputer"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "p": "2026-12-28T17:00:39+00:00",
+   "d": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the to",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "p": "2026-12-28T16:27:40+00:00",
+   "d": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "p": "2026-12-28T16:09:24+00:00",
+   "d": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The inc",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "p": "2026-12-28T16:04:50+00:00",
+   "d": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (R",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "p": "2026-12-28T15:47:05+00:00",
+   "d": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, follo",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -47,6 +111,14 @@
    "p": "2026-12-28T12:23:41+00:00",
    "d": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
    "src": "BleepingComputer"
+  },
+  {
+   "id": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "p": "2026-12-28T12:00:00+00:00",
+   "d": " CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection V",
+   "src": "CISA Advisories"
   },
   {
    "id": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
@@ -169,14 +241,6 @@
    "src": "The Hacker News"
   },
   {
-   "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "p": "2026-12-25T15:53:47+00:00",
-   "d": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management ",
-   "src": "The Hacker News"
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -185,67 +249,11 @@
    "src": "BleepingComputer"
   },
   {
-   "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "p": "2026-12-25T10:01:01+00:00",
-   "d": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in ",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "p": "2026-12-25T09:15:38+00:00",
-   "d": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "p": "2026-12-25T06:53:34+00:00",
-   "d": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "p": "2026-12-25T06:09:38+00:00",
-   "d": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f",
-   "src": "The Hacker News"
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "p": "2026-12-24T20:35:45+00:00",
    "d": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [.",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "p": "2026-12-24T14:00:43+00:00",
-   "d": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "p": "2026-12-24T13:02:50+00:00",
-   "d": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "src": "BleepingComputer"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "p": "2026-12-24T10:50:25+00:00",
-   "d": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [",
    "src": "BleepingComputer"
   },
   {
@@ -366,14 +374,6 @@
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
    "p": "2026-12-17T12:00:00+00:00",
    "d": " View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected s",
-   "src": "CISA Advisories"
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "title": "Oxford Instruments Imaris Viewer",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "p": "2026-12-17T12:00:00+00:00",
-   "d": " View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Vi",
    "src": "CISA Advisories"
   },
   {
