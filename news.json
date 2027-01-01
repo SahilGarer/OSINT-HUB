@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:20:29.463140+00:00",
+ "updated": "2027-01-01T06:10:39.353165+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,14 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "p": "2027-01-01T02:03:26+00:00",
+   "d": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build the",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -263,14 +271,6 @@
    "p": "2026-12-29T19:17:32+00:00",
    "d": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
    "src": "BleepingComputer"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "p": "2026-12-29T16:11:48+00:00",
-   "d": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber ",
-   "src": "The Hacker News"
   },
   {
    "id": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
