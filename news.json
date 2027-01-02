@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:40:01.982313+00:00",
+ "updated": "2027-01-02T05:38:32.546336+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,14 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "p": "2027-01-02T01:52:58+00:00",
+   "d": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report U",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -174,14 +182,6 @@
    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
    "p": "2026-12-31T01:18:44+00:00",
    "d": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busine",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "p": "2026-12-31T01:14:13+00:00",
-   "d": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an ",
    "src": "The Hacker News"
   },
   {
