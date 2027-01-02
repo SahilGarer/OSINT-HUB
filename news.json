@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:38:32.546336+00:00",
+ "updated": "2027-01-02T13:21:58.855690+00:00",
  "ok": [
   "CISA Advisories",
   "The Hacker News",
@@ -8,6 +8,30 @@
  ],
  "failed": [],
  "items": [
+  {
+   "id": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "p": "2027-01-02T12:30:52+00:00",
+   "d": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting ser",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "p": "2027-01-02T12:25:16+00:00",
+   "d": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for ",
+   "src": "The Hacker News"
+  },
+  {
+   "id": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "p": "2027-01-02T12:00:38+00:00",
+   "d": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker ru",
+   "src": "The Hacker News"
+  },
   {
    "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -53,7 +77,7 @@
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
    "p": "2027-01-01T07:02:29+00:00",
-   "d": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applic",
+   "d": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applica",
    "src": "The Hacker News"
   },
   {
@@ -153,36 +177,12 @@
    "src": "The Hacker News"
   },
   {
-   "id": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "p": "2026-12-31T08:34:19+00:00",
-   "d": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's ro",
-   "src": "The Hacker News"
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "p": "2026-12-31T08:15:23+00:00",
    "d": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files",
    "src": "BleepingComputer"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "p": "2026-12-31T02:17:50+00:00",
-   "d": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures ",
-   "src": "The Hacker News"
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "p": "2026-12-31T01:18:44+00:00",
-   "d": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busine",
-   "src": "The Hacker News"
   },
   {
    "id": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -213,7 +213,7 @@
    "title": "Apache Software Foundation discloses breach, resets credentials",
    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "p": "2026-12-30T13:58:29+00:00",
-   "d": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "d": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
    "src": "BleepingComputer"
   },
   {
